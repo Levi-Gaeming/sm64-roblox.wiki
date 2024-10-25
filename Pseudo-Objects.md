@@ -1,1 +1,1 @@
-# So for a good sm64 roblox game you usually want good objects, I have provided a rbxl with most interactions in the zip
+So for a good sm64 roblox game you usually want good objects, I have provided a rbxl with most interactions in the zip
